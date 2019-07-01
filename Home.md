@@ -1,3 +1,5 @@
+# This Wiki is still a heavy work in progress. If you notice a page missing, feel free to contribute and add it :)
+
 # PhatLoots Wiki
 Features:
 * Chests may be global or individual, global is essentially first come first server and allows for ninjaing of items.
@@ -10,9 +12,6 @@ Features:
 * In game GUI (/loot info) using a chest inventory allows for easily viewing the information of a PhatLoot
 * Nearly all messages/features are customizable and may be disabled.
 * Configurable loot conditions that make PhatLoots openable only if the condition is met.
-
-
-_Wiki Pages Coming Soon_
 
 # Getting Started
 * [Installing the Plugin](https://github.com/RednedEpic/PhatLoots/wiki/Installing-the-Plugin)
