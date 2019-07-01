@@ -21,4 +21,4 @@ Upon starting up your server, this should be the layout of your PhatLoots files:
 /tiers.yml
 ```
 
-For more information on what these configuration files do, take a look at the [Editing the Config Files](https://github.com/RednedEpic/PhatLoots/wiki/Editing%20the%20Config%20Files) page.
+For more information on what these configuration files do, take a look at the [Editing the Config Files](https://github.com/RednedEpic/PhatLoots/wiki/Editing-the-Config-Files) page.
