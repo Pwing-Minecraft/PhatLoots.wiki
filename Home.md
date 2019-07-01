@@ -15,7 +15,7 @@ Features:
 _Wiki Pages Coming Soon_
 
 # Getting Started
-* Installing the Plugin
+* [Installing the Plugin](https://github.com/RednedEpic/PhatLoots/wiki/Installing-the-Plugin)
 * Editing the Config Files
 * Command Reference
 * Permission List
