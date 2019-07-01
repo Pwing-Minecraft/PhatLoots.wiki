@@ -1,6 +1,6 @@
 # Getting Started
 * Installing the Plugin
-* Editing the Config File
+* Editing the Config Files
 * Command Reference
 * Permission List
 
