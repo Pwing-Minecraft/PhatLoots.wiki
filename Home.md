@@ -13,10 +13,15 @@ Features:
 
 
 _Wiki Pages Coming Soon_
+
+# Getting Started
+* Installing the Plugin
+* Editing the Config File
+* Command Reference
+* Permission List
+
 # Loot Tables
 * Creating Loot Tables
-* Manipulating Loot Tables
-* Editing the Config File
 * Using the PhatLoots GUI
 * Setting Up Mob Loot
 * Utilizing Loot Bags
@@ -25,6 +30,4 @@ _Wiki Pages Coming Soon_
 # Useful Links
 * Loot Options
 * Condition List
-* Command Reference
-* Permission List
 * YouTube Tutorials
