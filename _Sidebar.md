@@ -7,7 +7,7 @@
 # Loot Tables
 * Creating Loot Tables
 * Using the PhatLoots GUI
-* Setting Up Mob Loot
+* [Setting Up Mob Loot](https://github.com/RednedEpic/PhatLoots/wiki/Mob-Loot)
 * Utilizing Loot Bags
 * PhatLoots API
 
