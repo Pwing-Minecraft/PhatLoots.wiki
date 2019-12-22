@@ -1,7 +1,7 @@
 # Getting Started
 * [Installing the Plugin](https://github.com/RednedEpic/PhatLoots/wiki/Installing-the-Plugin)
 * [Editing the Config Files](https://github.com/RednedEpic/PhatLoots/wiki/Editing-the-Config-Files)
-* Command Reference
+* [Command Reference](https://github.com/RednedEpic/PhatLoots/wiki/Command-Reference)
 * Permission List
 
 # Loot Tables
