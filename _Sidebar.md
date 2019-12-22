@@ -1,6 +1,6 @@
 # Getting Started
 * [Installing the Plugin](https://github.com/RednedEpic/PhatLoots/wiki/Installing-the-Plugin)
-* Editing the Config Files
+* [Editing the Config Files](https://github.com/RednedEpic/PhatLoots/wiki/Editing-the-Config-Files)
 * Command Reference
 * Permission List
 
