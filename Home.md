@@ -1,4 +1,4 @@
-# This Wiki is still a heavy work in progress. If you notice a page missing, feel free to contribute and add it :)
+# This Wiki is still a work in progress. If you notice a page missing, feel free to contribute and add it :)
 
 # PhatLoots Wiki
 Features:
@@ -15,14 +15,15 @@ Features:
 
 # Getting Started
 * [Installing the Plugin](https://github.com/RednedEpic/PhatLoots/wiki/Installing-the-Plugin)
-* Editing the Config Files
-* Command Reference
-* Permission List
+* [Editing the Config Files](https://github.com/RednedEpic/PhatLoots/wiki/Editing-the-Config-Files)
+* [Command Reference](https://github.com/RednedEpic/PhatLoots/wiki/Command-Reference)
+* [Permission List](https://github.com/RednedEpic/PhatLoots/wiki/Permission-List)
 
 # Loot Tables
 * Creating Loot Tables
 * Using the PhatLoots GUI
-* Setting Up Mob Loot
+* [Setting Up Mob Loot](https://github.com/RednedEpic/PhatLoots/wiki/Mob-Loot)
+* [Setting Up Block Loot](https://github.com/RednedEpic/PhatLoots/wiki/Block-Loot)
 * Utilizing Loot Bags
 * PhatLoots API
 
