@@ -7,12 +7,12 @@
 - /loot help <command> - Display a command's usage
 
 ### Creating a PhatLoot:
-- /loot make <Name> - Create a PhatLoot with the given name
-- /loot link <Name> - Link the target Chest/Dispenser with a PhatLoot
-- /loot link hand<Name> - Link the item in hand with a PhatLoot
+- /loot make &lt;Name&gt; - Create a PhatLoot with the given name
+- /loot link &lt;Name&gt; - Link the target Chest/Dispenser with a PhatLoot
+- /loot link hand &lt;Name&gt; - Link the item in hand with a PhatLoot
 - /loot unlink [Name] - Unlink the target Block from a PhatLoot
-- /loot rename <PhatLoot> <Collection> <NewName> - Rename a PhatLoot Collection
-- /loot delete <Name> - Delete a PhatLoot
+- /loot rename &lt;PhatLoot&gt; &lt;Collection&gt; &lt;NewName&gt; - Rename a PhatLoot Collection
+- /loot delete &lt;Name&gt; - Delete a PhatLoot
 
 ### Setting up a PhatLoot:
 If Name is not specified then all PhatLoots that are linked to the target Block will be affected
@@ -26,9 +26,9 @@ Amount may be a number (100) or range (100-500)
 - /loot autoloot [Name] false - Set the specified PhatLoot to require players to manually take items from the PhatLoot chest
 - /loot round [Name] true - Set the specified PhatLoot to round down cooldown times (Daily/Hourly loots)
 - /loot round [Name] false - Set the specified PhatLoot to not round down cooldown times
-- /loot cost [Name] <Amount> - Set the cost of looting the specified PhatLoot
-- /loot money [Name] <Amount> - Set the money range to be looted from the specified PhatLoot
-- /loot exp [Name] <Amount> - Set the amount of experience to be gained upon looting the specified PhatLoot
+- /loot cost [Name] &lt;Amount&gt; - Set the cost of looting the specified PhatLoot
+- /loot money [Name] &lt;Amount&gt; - Set the money range to be looted from the specified PhatLoot
+- /loot exp [Name] &lt;Amount&gt; - Set the amount of experience to be gained upon looting the specified PhatLoot
 
 ### Manage Loot Commands:
 A Parameter starts with the 1 character id
@@ -80,13 +80,13 @@ Using auto as an enchantment will automatically enchant the item based on the pe
 ### Other Commands:
 - /loot list - List all PhatLoots
 - /loot info [Name] - Open the info GUI of the specified PhatLoot
-- /loot give <Player> <PhatLoot> [Title] - Force a Player to loot a specific PhatLoot
+- /loot give &lt;Player&gt; &lt;PhatLoot&gt; [Title] - Force a Player to loot a specific PhatLoot
 - /loot reset - Reset looted times for the target Block
-- /loot reset <Name> - Reset looted times for the specified PhatLoot
+- /loot reset &lt;Name&gt; - Reset looted times for the specified PhatLoot
 - /loot reset all - Reset looted times for all PhatLoots
 - /loot clean - Clean looted times for the target Block
-- /loot clean <Name> - Clean looted times for the specified PhatLoot
+- /loot clean &lt;Name&gt; - Clean looted times for the specified PhatLoot
 - /loot clean all - Clean looted times for all PhatLoots
-- /loot spill <Name> - Spills a PhatLoot at your location
-- /loot spill <Name> [world] [x] [y] [z] - Spills a PhatLoot at the given location
+- /loot spill &lt;Name&gt; - Spills a PhatLoot at your location
+- /loot spill &lt;Name&gt; [world] [x] [y] [z] - Spills a PhatLoot at the given location
 - /loot rl - Reload the PhatLoots Plugin
