@@ -5,7 +5,8 @@
 * [Permission List](https://github.com/RednedEpic/PhatLoots/wiki/Permission-List)
 
 # Loot Tables
-* Creating Loot Tables
+* [Creating Loot Tables](https://github.com/Redned235/PhatLoots/wiki/Creating-Loot-Tables)
+* [Editing Loot Tables](https://github.com/Redned235/PhatLoots/wiki/Editing-Loot-Tables)
 * Using the PhatLoots GUI
 * [Setting Up Mob Loot](https://github.com/RednedEpic/PhatLoots/wiki/Mob-Loot)
 * [Setting Up Block Loot](https://github.com/RednedEpic/PhatLoots/wiki/Block-Loot)
